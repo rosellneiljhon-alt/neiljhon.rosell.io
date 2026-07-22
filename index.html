@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Car Dealership</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#eee}
+header{background:#111;color:#fff;padding:15px;display:flex;justify-content:space-between}
+nav a{color:#fff;text-decoration:none;margin-left:15px}
+.hero{height:70vh;position:relative;overflow:hidden}
+.hero img{position:absolute;width:100%;height:100%;object-fit:cover;opacity:0;transition:1s}
+.hero img.active{opacity:1}
+.hero div{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,.5);padding:20px;color:#fff;text-align:center}
+.hero button{padding:10px 20px;margin-top:10px;background:#f30;color:#fff;border:none;cursor:pointer}
+section{padding:40px}
+#search{width:100%;padding:10px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 2px 10px #999}
+.card img{width:100%;height:150px;object-fit:cover}
+.card h3,.card p{padding:10px}
+.card button{margin:10px;padding:10px;background:#111;color:#fff;border:none;width:90%}
+form{display:flex;flex-direction:column;gap:10px;max-width:500px;margin:auto}
+input,textarea{padding:10px}
+form button{background:#f30;color:#fff;border:none;padding:12px}
+footer{background:#111;color:#fff;text-align:center;padding:20px;margin-top:30px}
+</style>
+</head>
+<body>
+
+<header>
+<h2>🚗 ROSELL'S DELEARSHIP</h2>
+<nav>
+<a href="#">Home</a>
+<a href="#cars">Cars</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<header>
+   <!DOCTYPE html>
+<html>
+<head>
+<title>Social Icons</title>
+
+<style>
+
+body{
+    background:#222;
+}
+
+/* Navbar */
+.navbar{
+    padding:20px;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+/* Icon size */
+.nav-links img{
+    width:45px;
+    height:45px;
+    object-fit:contain;
+    transition:0.3s;
+}
+
+/* Hover effect */
+.nav-links img:hover{
+    transform:scale(1.2);
+}
+
+
+/* Optional: different sizes */
+.facebook{
+    width:45px;
+    height:45px;
+}
+
+.instagram{
+    width:45px;
+    height:45px;
+}
+
+.gmail{
+    width:45px;
+    height:45px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="navbar">
+
+<ul class="nav-links">
+
+<li>
+<a href="https://www.facebook.com/" target="_blank">
+<img class="facebook" 
+src="https://cdn-icons-png.flaticon.com/512/733/733547.png" 
+alt="Facebook">
+</a>
+</li>
+
+
+<li>
+<a href="https://www.instagram.com/" target="_blank">
+<img class="instagram" 
+src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" 
+alt="Instagram">
+</a>
+</li>
+
+
+<li>
+<a href="https://mail.google.com/" target="_blank">
+<img class="gmail" 
+src="https://cdn-icons-png.flaticon.com/512/732/732200.png" 
+alt="Gmail">
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</header>
+
+</body>
+</html>
+
+</header>
+
+</header>
+
+<div class="hero">
+<img class="slide active" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1200">
+<img class="slide" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200">
+<img class="slide" src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=1200">
+<div>
+<h1>Find Your Dream Car</h1>
+<p>Luxury • Sports • Electric</p>
+<button onclick="document.getElementById('cars').scrollIntoView()">Browse Cars</button>
+</div>
+</div>
+
+<section id="cars">
+<h2>Featured Cars</h2>
+<input id="search" placeholder="Search cars...">
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500">
+<h3>BMW M4</h3>
+<p>$75,000</p>
+<button>View</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=500">
+<h3>Mercedes C-Class</h3>
+<p>$62,000</p>
+<button>View</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=500">
+<h3>Tesla Model S</h3>
+<p>$90,000</p>
+<button>View</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=500">
+<h3>Ford Mustang</h3>
+<p>$58,000</p>
+<button>View</button>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2 style="text-align:center">Contact Us</h2>
+<form id="form">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Email" required>
+<textarea placeholder="Message"></textarea>
+<button>Send</button>
+</form>
+</section>
+
+<footer>
+© 2026 DriveMax Car Dealership
+</footer>
+
+<script>
+let slides=document.querySelectorAll(".slide"),i=0;
+setInterval(()=>{
+slides[i].classList.remove("active");
+i=(i+1)%slides.length;
+slides[i].classList.add("active");
+},3000);
+
+document.getElementById("search").onkeyup=function(){
+let v=this.value.toLowerCase();
+document.querySelectorAll(".card").forEach(c=>{
+c.style.display=c.innerText.toLowerCase().includes(v)?"block":"none";
+});
+};
+
+document.getElementById("form").onsubmit=function(e){
+e.preventDefault();
+alert("Thanks! We received your message.");
+this.reset();
+};
+</script>
+
+</body>
+</html>
